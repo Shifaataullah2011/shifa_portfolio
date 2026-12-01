@@ -1,14 +1,14 @@
 :root {
-  --cream: #fffaf4;
-  --blush: #f7e4e4;
-  --pink: #d97891;
-  --rose: #b95d75;
-  --peach: #f2bda9;
-  --lilac: #beb1d8;
-  --mint: #b9ddd2;
-  --blue: #91b8ce;
-  --ink: #4d4050;
-  --muted: #807181;
+  --cream: #fbf9f8;
+  --blush: #f8e5ee;
+  --pink: #d982a6;
+  --rose: #a84f77;
+  --peach: #f4d6ca;
+  --lilac: #dcd5ec;
+  --mint: #c4e7df;
+  --blue: #acd9d4;
+  --ink: #453e4b;
+  --muted: #766d7b;
   --white: #ffffff;
 }
 
@@ -936,5 +936,236 @@ footer a {
 
   .mini-stats strong {
     font-size: 24px;
+  }
+}
+
+.topbar {
+  border-bottom-color: rgba(91, 157, 151, 0.18);
+}
+
+.brand-mark {
+  background: linear-gradient(145deg, var(--pink), #6db8ad);
+  box-shadow: 5px 5px 0 var(--mint);
+}
+
+.page {
+  min-height: 100vh;
+  padding-top: 120px;
+}
+
+.hero {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  background:
+    radial-gradient(ellipse at 18% 82%, rgba(196, 231, 223, 0.52), transparent 34%),
+    radial-gradient(ellipse at 83% 18%, rgba(248, 229, 238, 0.76), transparent 36%),
+    var(--cream);
+}
+
+.hero-copy {
+  max-width: 900px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin-bottom: 20px;
+  font-size: clamp(58px, 10vw, 112px);
+  letter-spacing: -0.06em;
+}
+
+.hero-quote {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(20px, 3vw, 30px);
+  font-style: normal;
+}
+
+.hero-quote em {
+  color: var(--rose);
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+
+.hero-actions {
+  justify-content: center;
+}
+
+.button {
+  border-color: #9dcfc5;
+}
+
+.button-primary {
+  border-color: transparent;
+  background: linear-gradient(110deg, #d982a6, #73b9ad);
+  box-shadow: 0 10px 24px rgba(109, 184, 173, 0.2);
+}
+
+.button-secondary {
+  color: #438d84;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.eyebrow,
+.skill-level {
+  color: #438d84;
+}
+
+.section-heading {
+  margin-bottom: 36px;
+}
+
+.section-heading h1,
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 1;
+}
+
+.section-heading h1 em,
+.section-heading h2 em {
+  color: var(--pink);
+}
+
+.about-page {
+  background:
+    radial-gradient(ellipse at 88% 18%, rgba(248, 229, 238, 0.65), transparent 34%),
+    var(--cream);
+}
+
+.about-copy {
+  max-width: 800px;
+  font-size: 17px;
+}
+
+.skills-page {
+  background:
+    radial-gradient(ellipse at 8% 12%, rgba(196, 231, 223, 0.55), transparent 34%),
+    #f8f5f7;
+}
+
+.skill-card {
+  border-color: rgba(109, 184, 173, 0.2);
+}
+
+.skill-icon {
+  background: #75bcb1;
+}
+
+.scratch-card .skill-icon {
+  background: #e5a5bb;
+}
+
+.java-card .skill-icon {
+  background: #c3b9df;
+}
+
+.js-card .skill-icon {
+  background: #c1e1d7;
+}
+
+.skill-card h2,
+.project-copy h2 {
+  margin: 5px 0 7px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+}
+
+.projects-page {
+  background:
+    radial-gradient(ellipse at 92% 10%, rgba(196, 231, 223, 0.48), transparent 33%),
+    var(--cream);
+}
+
+.projects-grid {
+  max-width: 1050px;
+}
+
+.project-card {
+  grid-template-columns: 1fr;
+  min-height: 280px;
+  border-color: rgba(109, 184, 173, 0.2);
+}
+
+.project-card:nth-child(even) {
+  background: #fcf7fa;
+}
+
+.project-copy {
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.project-tags span {
+  color: #438d84;
+  background: var(--mint);
+}
+
+.project-card:nth-child(even) .project-tags span {
+  color: var(--rose);
+  background: var(--blush);
+}
+
+.project-result strong,
+footer a {
+  color: #438d84;
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 30px;
+  border-top-color: rgba(109, 184, 173, 0.25);
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    height: auto;
+    min-height: 68px;
+    padding: 12px 20px;
+  }
+
+  .brand > span:last-child {
+    display: inline;
+  }
+
+  .navigation {
+    gap: 12px;
+  }
+
+  .nav-link {
+    padding: 10px 0;
+  }
+
+  .nav-link::after {
+    bottom: 3px;
+  }
+
+  .page {
+    min-height: 100vh;
+    padding: 120px 20px 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .navigation {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+
+  .page {
+    padding-top: 145px;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 15vw, 68px);
   }
 }
