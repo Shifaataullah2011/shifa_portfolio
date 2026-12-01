@@ -1,113 +1,186 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The portfolio of [Your Name].">
-  <meta name="theme-color" content="#fbf8fc">
-  <title>[Your Name] | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="[Your Name], home">[YN]<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch theme">
-      <span class="sun" aria-hidden="true">☼</span>
-      <span class="moon" aria-hidden="true">☾</span>
-    </button>
-  </header>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Shifa Ataullah, a student developer.">
+    <title>Shifa Ataullah | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Shifa Ataullah</span>
+      </a>
+      <nav class="navigation" aria-label="Primary navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+      </nav>
+    </header>
 
-  <main>
-    <section class="hero page-width" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">PORTFOLIO <span>—</span> 2026</p>
-        <h1 id="hero-title">Hello, I’m<br><span>[Your Name]</span><i>.</i></h1>
-        <p class="tagline">I make thoughtful digital experiences that turn good ideas into something people love to use.</p>
-        <a class="text-link" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
-      </div>
-      <figure class="hero-image">
-        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=960&q=85" alt="Portrait placeholder; replace with your own photo">
-        <figcaption><span>YOUR PHOTO HERE</span><span>01 — 03</span></figcaption>
-        <span class="spark" aria-hidden="true">✳</span>
-      </figure>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
-    </section>
+    <main>
+      <section class="page hero" id="home">
+        <div class="decor decor-dots" aria-hidden="true"></div>
+        <div class="flower flower-one" aria-hidden="true"><span></span><i></i></div>
+        <div class="flower flower-two" aria-hidden="true"><span></span><i></i></div>
 
-    <section class="about section-band" id="about" aria-labelledby="about-title">
-      <div class="page-width about-grid">
-        <div>
-          <p class="eyebrow">A LITTLE ABOUT ME</p>
-          <h2 id="about-title">Ideas first.<br><span>People always.</span></h2>
+        <div class="hero-copy">
+          <p class="eyebrow">Student Developer &amp; Creative Builder</p>
+          <h1>Turning curiosity into<br><em>working ideas.</em></h1>
+          <p class="hero-quote">“I am a freak, a freak for knowledge.”</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#about">About me</a>
+          </div>
         </div>
-        <div class="about-copy">
-          <p>I’m [Your Name], a [your role] who enjoys making useful, considered things for the web. I care about the details, the big picture, and the people on the other side of the screen.</p>
-          <p>When I’m not making things, I’m usually [a hobby or small detail about you].</p>
-        </div>
-      </div>
-    </section>
 
-    <section class="projects page-width" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">SELECTED WORK / 2024—26</p>
-          <h2 id="projects-title">A few things<br><span>I’ve made.</span></h2>
+        <div class="hero-art" aria-label="Decorative portrait illustration">
+          <div class="portrait-frame">
+            <div class="portrait-sun"></div>
+            <div class="portrait-person">
+              <div class="hair"></div>
+              <div class="face"><span class="eye eye-left"></span><span class="eye eye-right"></span></div>
+              <div class="body"></div>
+            </div>
+            <div class="code-card card-python">{ }<span>Python</span></div>
+            <div class="code-card card-ai">AI<span>Learning</span></div>
+          </div>
         </div>
-        <p class="section-aside">Small collection.<br>Big enthusiasm.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-art art-lilac" aria-hidden="true"><span class="art-label">01 / APP</span><span class="orbit"></span></div>
-          <p class="project-type">01 — [PROJECT TYPE] <span>2026</span></p>
-          <h3>[Project One]</h3>
-          <p>A short sentence about the problem you solved and what made this project meaningful.</p>
-          <a class="project-link" href="mailto:hello@example.com?subject=Project%20One">Ask me about this <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project-card">
-          <div class="project-art art-pink" aria-hidden="true"><span class="art-label">02 / WEB</span><span class="stack-card"></span></div>
-          <p class="project-type">02 — [PROJECT TYPE] <span>2025</span></p>
-          <h3>[Project Two]</h3>
-          <p>A short sentence about the tools, ideas, or collaboration behind this work.</p>
-          <a class="project-link" href="mailto:hello@example.com?subject=Project%20Two">Ask me about this <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project-card">
-          <div class="project-art art-yellow" aria-hidden="true"><span class="art-label">03 / BRAND</span><span class="sunrise"></span></div>
-          <p class="project-type">03 — [PROJECT TYPE] <span>2024</span></p>
-          <h3>[Project Three]</h3>
-          <p>A short sentence about the outcome, a detail you love, or what you learned along the way.</p>
-          <a class="project-link" href="mailto:hello@example.com?subject=Project%20Three">Ask me about this <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-    </section>
+      </section>
 
-    <section class="contact section-band" id="contact" aria-labelledby="contact-title">
-      <div class="page-width contact-inner">
-        <div>
-          <p class="eyebrow">HAVE A GOOD ONE IN MIND?</p>
-          <h2 id="contact-title">Let’s make<br><span>it happen.</span></h2>
+      <section class="page content-page" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">01 / About me</p>
+          <h2>A little <em>about me</em></h2>
         </div>
-        <div class="contact-action">
-          <p>I’m always up for a thoughtful conversation or an interesting collaboration.</p>
-          <a class="contact-button" href="mailto:hello@example.com">Say hello <span aria-hidden="true">↗</span></a>
-          <p class="contact-email">Or write to <a href="mailto:hello@example.com">hello@example.com</a></p>
+        <div class="about-grid">
+          <div class="about-visual" aria-label="Student learning illustration">
+            <div class="desk-plant" aria-hidden="true"><span></span><i></i></div>
+            <div class="laptop">
+              <div class="laptop-screen">
+                <span>&lt;/&gt;</span>
+                <div class="terminal-lines"><i></i><i></i><i></i></div>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+          </div>
+          <div class="about-copy">
+            <p class="lead">I am a high school student who loves to follow many paths and experience everything life has to offer.</p>
+            <p>My mom encouraged me to join WST classes and take computer science courses in high school. That support sparked my interest in technology and gave me the confidence to keep building.</p>
+            <p>I am currently learning Java and have an intermediate foundation in Python. I am also excited to explore C++, C#, and many more languages and styles of development.</p>
+            <div class="mini-stats">
+              <div><strong>3+</strong><span>Languages</span></div>
+              <div><strong>6+</strong><span>Projects</span></div>
+              <div><strong>∞</strong><span>Curiosity</span></div>
+            </div>
+          </div>
         </div>
-        <span class="contact-flower" aria-hidden="true">✳</span>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer page-width">
-    <a class="wordmark" href="#home">[YN]<span>.</span></a>
-    <p>Made with care by [Your Name] · © 2026</p>
-    <a class="back-top" href="#home">Back to top ↑</a>
-  </footer>
-</body>
+      <section class="page content-page skills-page" id="skills">
+        <div class="section-heading centered">
+          <p class="eyebrow">02 / My toolkit</p>
+          <h2>Skills I’m <em>growing</em></h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card python-card">
+            <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
+            <div>
+              <span class="skill-level">Intermediate</span>
+              <h3>Python</h3>
+              <p>My most experienced language, used for AI projects and problem-solving.</p>
+            </div>
+          </article>
+          <article class="skill-card scratch-card">
+            <div class="skill-icon scratch-icon" aria-hidden="true"><i></i></div>
+            <div>
+              <span class="skill-level">Experienced</span>
+              <h3>Scratch</h3>
+              <p>Used to build mini games, quests, and playful interactive ideas.</p>
+            </div>
+          </article>
+          <article class="skill-card java-card">
+            <div class="skill-icon" aria-hidden="true">{ }</div>
+            <div>
+              <span class="skill-level">Learning</span>
+              <h3>Java</h3>
+              <p>Currently developing my understanding of object-oriented programming.</p>
+            </div>
+          </article>
+          <article class="skill-card js-card">
+            <div class="skill-icon" aria-hidden="true">JS</div>
+            <div>
+              <span class="skill-level">Beginner</span>
+              <h3>JavaScript</h3>
+              <p>The language I’m exploring for interactive web experiences.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page content-page projects-page" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">03 / Selected work</p>
+          <h2>Projects &amp; <em>experiments</em></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-art weather-art" aria-label="AI weather detector illustration">
+              <div class="weather-sun"></div>
+              <div class="weather-cloud"><i></i><i></i></div>
+              <div class="scan-line"></div>
+              <div class="weather-label">82% confidence</div>
+            </div>
+            <div class="project-copy">
+              <div class="project-tags"><span>Python</span><span>AI</span><span>Data</span></div>
+              <h3>AI Weather Detector</h3>
+              <p>I trained an AI model to recognize weather patterns, supporting faster sorting of large sets of weather data.</p>
+              <div class="project-result"><strong>80–85%</strong><span>Model accuracy</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art game-art" aria-label="Mini video game illustration">
+              <div class="game-sky"><i class="star star-one"></i><i class="star star-two"></i><i class="star star-three"></i></div>
+              <div class="game-character"><span></span></div>
+              <div class="game-platform"></div>
+              <div class="game-controls"><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-copy">
+              <div class="project-tags"><span>Scratch</span><span>JavaScript</span><span>Games</span></div>
+              <h3>Creative Mini Games</h3>
+              <p>A collection of playful games made to experiment with logic, interaction, patience, and creative problem-solving.</p>
+              <div class="project-result"><strong>Many</strong><span>Ideas built</span></div>
+            </div>
+          </article>
+        </div>
+
+        <footer>
+          <p>Let’s build something meaningful.</p>
+          <a href="mailto:hello@example.com">Get in touch <span aria-hidden="true">→</span></a>
+        </footer>
+      </section>
+    </main>
+
+    <script>
+      const links = document.querySelectorAll(".nav-link");
+      const sections = document.querySelectorAll(".page");
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            links.forEach((link) => {
+              link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+            });
+          }
+        });
+      }, { threshold: 0.55 });
+
+      sections.forEach((section) => observer.observe(section));
+    </script>
+  </body>
 </html>
